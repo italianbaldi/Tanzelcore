@@ -1,0 +1,64 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tanzelcore.module"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:5-74
+8        android:minSdkVersion="27"
+8-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:15-41
+9        android:targetSdkVersion="34" />
+9-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:42-71
+10
+11    <!--
+12         Overlay runs inside the HOST process (Melon Sandbox), so this
+13         permission declaration here is informational for the module APK
+14         itself (e.g. if its own UI ever needs it); the actual overlay
+15         window is created using the host app's own overlay permission
+16         grant, since WindowManager.addView() runs in the host's process
+17         context once injected. See OverlayService.java for the caveat on
+18         needing SYSTEM_ALERT_WINDOW granted to the HOST package.
+19    -->
+20    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+20-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:14:5-78
+20-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:14:22-75
+21
+22    <application
+22-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:16:5-29:19
+23        android:allowBackup="false"
+23-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:19:9-36
+24        android:description="@string/module_description"
+24-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:18:9-57
+25        android:extractNativeLibs="false"
+26        android:hasCode="true"
+26-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:20:9-31
+27        android:label="Tanzelcore" >
+27-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:17:9-35
+28
+29        <!--
+30             Marks this APK as an Xposed module for the manager UI to find it
+31             (legacy convention some managers still scan for alongside the
+32             modern META-INF/xposed metadata).
+33        -->
+34        <meta-data
+34-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:9-71
+35            android:name="xposedmodule"
+35-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:20-47
+36            android:value="true" />
+36-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:48-68
+37        <meta-data
+37-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:9-98
+38            android:name="xposeddescription"
+38-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:20-52
+39            android:value="@string/module_description" />
+39-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:53-95
+40        <meta-data
+40-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:9-74
+41            android:name="xposedminversion"
+41-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:20-51
+42            android:value="100" />
+42-->/data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:52-71
+43    </application>
+44
+45</manifest>

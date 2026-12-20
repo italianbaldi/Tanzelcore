@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.tanzelcore.module">
+
+    <uses-sdk android:minSdkVersion="27" android:targetSdkVersion="34" />
+
+    <!-- Overlay runs inside the HOST process (Melon Sandbox), so this
+         permission declaration here is informational for the module APK
+         itself (e.g. if its own UI ever needs it); the actual overlay
+         window is created using the host app's own overlay permission
+         grant, since WindowManager.addView() runs in the host's process
+         context once injected. See OverlayService.java for the caveat on
+         needing SYSTEM_ALERT_WINDOW granted to the HOST package. -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <application
+        android:label="Tanzelcore"
+        android:description="@string/module_description"
+        android:allowBackup="false"
+        android:hasCode="true">
+
+        <!-- Marks this APK as an Xposed module for the manager UI to find it
+             (legacy convention some managers still scan for alongside the
+             modern META-INF/xposed metadata). -->
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="@string/module_description" />
+        <meta-data android:name="xposedminversion" android:value="100" />
+
+    </application>
+</manifest>

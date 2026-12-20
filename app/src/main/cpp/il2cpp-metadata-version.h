@@ -1,0 +1,3 @@
+#pragma once
+
+#define __IL2CPP_METADATA_VERSION 390

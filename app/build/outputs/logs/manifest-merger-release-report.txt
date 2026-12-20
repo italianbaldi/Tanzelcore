@@ -1,0 +1,60 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:2:1-30:12
+	package
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:3:5-36
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:2:11-69
+uses-sdk
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:5-74
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:5-74
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:5-74
+	android:targetSdkVersion
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:42-71
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:5:15-41
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:14:5-78
+	android:name
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:14:22-75
+application
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:16:5-29:19
+INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:16:5-29:19
+	android:extractNativeLibs
+		INJECTED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:17:9-35
+	android:hasCode
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:20:9-31
+	android:allowBackup
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:19:9-36
+	android:description
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:18:9-57
+meta-data#xposedmodule
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:9-71
+	android:value
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:48-68
+	android:name
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:25:20-47
+meta-data#xposeddescription
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:9-98
+	android:value
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:53-95
+	android:name
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:26:20-52
+meta-data#xposedminversion
+ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:9-74
+	android:value
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:52-71
+	android:name
+		ADDED from /data/data/com.termux/files/home/Tanzelcore/app/src/main/AndroidManifest.xml:27:20-51

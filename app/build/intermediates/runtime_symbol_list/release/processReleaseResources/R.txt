@@ -1,0 +1,2 @@
+int drawable ic_toggle 0x7f010000
+int string module_description 0x7f020000

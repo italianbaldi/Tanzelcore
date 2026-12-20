@@ -1,0 +1,8 @@
+<dependencies>
+  <compile
+      roots="io.github.libxposed:api:102.0.0@aar">
+    <dependency
+        name="io.github.libxposed:api:102.0.0@aar"
+        simpleName="io.github.libxposed:api"/>
+  </compile>
+</dependencies>

@@ -1,0 +1,7 @@
+com.tanzelcore.module.app-pngs-0 /data/data/com.termux/files/home/Tanzelcore/app/build/generated/res/pngs/release
+com.tanzelcore.module.app-resValues-1 /data/data/com.termux/files/home/Tanzelcore/app/build/generated/res/resValues/release
+com.tanzelcore.module.app-packageReleaseResources-2 /data/data/com.termux/files/home/Tanzelcore/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.tanzelcore.module.app-packageReleaseResources-3 /data/data/com.termux/files/home/Tanzelcore/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.tanzelcore.module.app-release-4 /data/data/com.termux/files/home/Tanzelcore/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.tanzelcore.module.app-main-5 /data/data/com.termux/files/home/Tanzelcore/app/src/main/res
+com.tanzelcore.module.app-release-6 /data/data/com.termux/files/home/Tanzelcore/app/src/release/res

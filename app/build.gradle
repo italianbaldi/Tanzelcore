@@ -1,0 +1,52 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tanzelcore.module'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.tanzelcore.module"
+        minSdk 27
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        ndk {
+            // arm64 only - matches the dumped libil2cpp.so (ELF64 AArch64).
+            abiFilters "arm64-v8a"
+        }
+
+        externalNativeBuild {
+            cmake {
+                cppFlags "-std=c++20"
+            }
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.22.1"
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false // keep class/method names intact for java_init.list resolution
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Confirmed to exist at this exact coordinate (javadoc.io mirrors only
+    // published Maven Central artifacts; 102.0.0's javadoc is live there).
+    compileOnly 'io.github.libxposed:api:102.0.0'
+}

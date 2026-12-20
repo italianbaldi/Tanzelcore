@@ -1,0 +1,16 @@
+<libraries>
+  <library
+      name="io.github.libxposed:api:102.0.0@aar"
+      jars="/data/data/com.termux/files/home/.gradle/caches/transforms-4/766a7df385474ac9e7663d297ac9903e/transformed/api-102.0.0/jars/classes.jar"
+      resolved="io.github.libxposed:api:102.0.0"
+      provided="true"
+      folder="/data/data/com.termux/files/home/.gradle/caches/transforms-4/766a7df385474ac9e7663d297ac9903e/transformed/api-102.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+</libraries>
